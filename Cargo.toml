@@ -37,7 +37,7 @@ tempfile = "3.27.0"
 thiserror = "2.0.21"
 tokio = "1.54.1"
 tokio-tungstenite = { version = "0.30.0", default-features = false, features = ["handshake"] }
-uniffi = "0.32.2"
+uniffi = "0.33.0"
 zeroize = "1.9.1"
 
 [workspace.lints.rust]
