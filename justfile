@@ -9,7 +9,7 @@ setup:
 schema:
     cargo run -q -p protocol --features schema --bin protocol-schema docs/protocol
 
-litellm_commit := "fb0077053885f95ab3d4f302aec15024733705e2"
+litellm_commit := "8fec6f66645dddb92aebe08cf94407d3c4e6ba42"
 
 # The Claude, OpenAI and Gemini chat prices from LiteLLM's table at `litellm_commit`, bundled in collied.
 prices:
