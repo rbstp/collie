@@ -141,6 +141,13 @@
     "input_cost_per_token": 0.000004,
     "output_cost_per_token": 0.00002
   },
+  "claude-opus-5-6": {
+    "cache_creation_input_token_cost": 0.000005,
+    "cache_creation_input_token_cost_above_1hr": 0.000008,
+    "cache_read_input_token_cost": 2E-7,
+    "input_cost_per_token": 0.000004,
+    "output_cost_per_token": 0.00002
+  },
   "claude-sonnet-4-5": {
     "cache_creation_input_token_cost": 0.00000375,
     "cache_creation_input_token_cost_above_1hr": 0.000006,
@@ -170,6 +177,13 @@
     "output_cost_per_token": 0.00001
   },
   "claude-sonnet-5-5": {
+    "cache_creation_input_token_cost": 0.0000025,
+    "cache_creation_input_token_cost_above_1hr": 0.000004,
+    "cache_read_input_token_cost": 1E-7,
+    "input_cost_per_token": 0.000002,
+    "output_cost_per_token": 0.00001
+  },
+  "claude-sonnet-5-6": {
     "cache_creation_input_token_cost": 0.0000025,
     "cache_creation_input_token_cost_above_1hr": 0.000004,
     "cache_read_input_token_cost": 1E-7,
@@ -332,6 +346,11 @@
   "gemini-gemma-2-9b-it": {
     "input_cost_per_token": 3.5E-7,
     "output_cost_per_token": 0.00000105
+  },
+  "gemini-helium": {
+    "cache_read_input_token_cost": 7.5E-8,
+    "input_cost_per_token": 0.0000015,
+    "output_cost_per_token": 0.0000075
   },
   "gemini-omni-1.1-flash": {
     "input_cost_per_token": 0.0000015,
@@ -803,6 +822,16 @@
     "output_cost_per_token": 5E-7,
     "output_cost_per_token_above_272k_tokens": 7.5E-7
   },
+  "gpt-6-luna-healthcare": {
+    "cache_creation_input_token_cost": 1.25E-7,
+    "cache_creation_input_token_cost_above_272k_tokens": 2.5E-7,
+    "cache_read_input_token_cost": 1E-8,
+    "cache_read_input_token_cost_above_272k_tokens": 2E-8,
+    "input_cost_per_token": 1E-7,
+    "input_cost_per_token_above_272k_tokens": 2E-7,
+    "output_cost_per_token": 5E-7,
+    "output_cost_per_token_above_272k_tokens": 7.5E-7
+  },
   "gpt-6-rosalind": {
     "cache_creation_input_token_cost": 0.0000125,
     "cache_creation_input_token_cost_above_272k_tokens": 0.000025,
@@ -851,6 +880,16 @@
     "output_cost_per_token": 0.000005,
     "output_cost_per_token_above_272k_tokens": 0.0000075
   },
+  "gpt-6.1-terra-healthcare": {
+    "cache_creation_input_token_cost": 0.00000125,
+    "cache_creation_input_token_cost_above_272k_tokens": 0.0000025,
+    "cache_read_input_token_cost": 5E-8,
+    "cache_read_input_token_cost_above_272k_tokens": 1E-7,
+    "input_cost_per_token": 0.000001,
+    "input_cost_per_token_above_272k_tokens": 0.000002,
+    "output_cost_per_token": 0.000005,
+    "output_cost_per_token_above_272k_tokens": 0.0000075
+  },
   "gpt-6.2-astra": {
     "cache_creation_input_token_cost": 0.00001,
     "cache_creation_input_token_cost_above_272k_tokens": 0.00002,
@@ -881,6 +920,16 @@
     "output_cost_per_token": 0.00004,
     "output_cost_per_token_above_272k_tokens": 0.00006
   },
+  "gpt-6.2-cyber": {
+    "cache_creation_input_token_cost": 0.00005,
+    "cache_creation_input_token_cost_above_272k_tokens": 0.0001,
+    "cache_read_input_token_cost": 0.000002,
+    "cache_read_input_token_cost_above_272k_tokens": 0.000004,
+    "input_cost_per_token": 0.00004,
+    "input_cost_per_token_above_272k_tokens": 0.00008,
+    "output_cost_per_token": 0.0002,
+    "output_cost_per_token_above_272k_tokens": 0.0003
+  },
   "gpt-6.2-sol": {
     "cache_creation_input_token_cost": 0.0000025,
     "cache_creation_input_token_cost_above_272k_tokens": 0.000005,
@@ -900,6 +949,36 @@
     "input_cost_per_token_above_272k_tokens": 0.000004,
     "output_cost_per_token": 0.00001,
     "output_cost_per_token_above_272k_tokens": 0.000015
+  },
+  "gpt-6.3-astra": {
+    "cache_creation_input_token_cost": 0.00001,
+    "cache_creation_input_token_cost_above_272k_tokens": 0.00002,
+    "cache_read_input_token_cost": 4E-7,
+    "cache_read_input_token_cost_above_272k_tokens": 8E-7,
+    "input_cost_per_token": 0.000008,
+    "input_cost_per_token_above_272k_tokens": 0.000016,
+    "output_cost_per_token": 0.00004,
+    "output_cost_per_token_above_272k_tokens": 0.00006
+  },
+  "gpt-6.3-astra-healthcare": {
+    "cache_creation_input_token_cost": 0.00001,
+    "cache_creation_input_token_cost_above_272k_tokens": 0.00002,
+    "cache_read_input_token_cost": 4E-7,
+    "cache_read_input_token_cost_above_272k_tokens": 8E-7,
+    "input_cost_per_token": 0.000008,
+    "input_cost_per_token_above_272k_tokens": 0.000016,
+    "output_cost_per_token": 0.00004,
+    "output_cost_per_token_above_272k_tokens": 0.00006
+  },
+  "gpt-6.3-astra-law": {
+    "cache_creation_input_token_cost": 0.00001,
+    "cache_creation_input_token_cost_above_272k_tokens": 0.00002,
+    "cache_read_input_token_cost": 4E-7,
+    "cache_read_input_token_cost_above_272k_tokens": 8E-7,
+    "input_cost_per_token": 0.000008,
+    "input_cost_per_token_above_272k_tokens": 0.000016,
+    "output_cost_per_token": 0.00004,
+    "output_cost_per_token_above_272k_tokens": 0.00006
   },
   "gpt-audio": {
     "input_cost_per_token": 0.0000025,
